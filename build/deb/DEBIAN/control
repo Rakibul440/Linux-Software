@@ -1,0 +1,8 @@
+Package: my-story
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3
+Maintainer: Rakibul Islam Mondal <rakibul@genoryx.in>
+Description: A small Python story and System Info app.

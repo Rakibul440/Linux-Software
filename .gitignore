@@ -1,47 +1,47 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
+# # Byte-compiled / optimized / DLL files
+# __pycache__/
+# *.py[cod]
+# *$py.class
 
-# Virtual environments
-.venv/
-venv/
-ENV/
-env/
+# # Virtual environments
+# .venv/
+# venv/
+# ENV/
+# env/
 
-# Distribution / packaging
-build/
-dist/
-*.egg-info/
-*.egg
+# # Distribution / packaging
+# build/
+# dist/
+# *.egg-info/
+# *.egg
 
-# Test and coverage output
-.pytest_cache/
-.coverage
-.coverage.*
-htmlcov/
-.tox/
-.nox/
+# # Test and coverage output
+# .pytest_cache/
+# .coverage
+# .coverage.*
+# htmlcov/
+# .tox/
+# .nox/
 
-# Type-checking and linting caches
-.mypy_cache/
-.pyre/
-.pytype/
-.ruff_cache/
+# # Type-checking and linting caches
+# .mypy_cache/
+# .pyre/
+# .pytype/
+# .ruff_cache/
 
-# Jupyter Notebook
-.ipynb_checkpoints/
+# # Jupyter Notebook
+# .ipynb_checkpoints/
 
-# Environment variables
-.env
-.env.*
+# # Environment variables
+# .env
+# .env.*
 
-# IDE and editor settings
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
+# # IDE and editor settings
+# .vscode/
+# .idea/
+# *.sublime-project
+# *.sublime-workspace
 
-# macOS / Windows
-.DS_Store
-Thumbs.db
+# # macOS / Windows
+# .DS_Store
+# Thumbs.db
