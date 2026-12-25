@@ -74,7 +74,7 @@ To completely remove the package and its system configuration files:
 ```bash
 sudo apt purge my-story
 ```
-
+<!-- 
 ## Getting Started
 
 ### Prerequisites
@@ -202,3 +202,5 @@ The project license will be specified here.
 ## Acknowledgments
 
 Thanks to everyone who contributes ideas, code, testing, documentation, and feedback to the project.
+
+ -->
