@@ -22,7 +22,7 @@ You can install **ur-story** using the prebuilt Debian (`.deb`) package.
 **1. Download the package**
 
 ```bash
-wget https://github.com/Rakibul440/Linux-Software/blob/main/my-story_1.0.0_all.deb
+wget https://raw.githubusercontent.com/Rakibul440/Linux-Software/main/my-story_1.0.0_all.deb
 ```
 
 **2. Install the application**
